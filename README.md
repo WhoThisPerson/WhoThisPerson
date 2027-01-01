@@ -19,11 +19,11 @@ I'm [Qirong](https://www.linkedin.com/in/qirongwu), a software developer based i
 
 I design and build whatever might come to mind. When I'm free, chances are I'll attempt to build it.
 
-Right now, I am primarily using React, Typescript, and Node for full stack apps and Python for virtually everything else.
+Right now, I'm digging into AI and looking to contribute to open source.
 
 Check out my [portfolio website](https://whothisperson.github.io/Portfolio/) for more details
 
-![Visitor Count](https://vbr.nathanchung.dev/badge?page_id=WhpThisPerson.WhoThisPerson&color=00cf00) 
+![Visitor Count](https://vbr.nathanchung.dev/badge?page_id=WhpThisPerson.WhoThisPerson&color=00cf00)
 
 ## Some GitHub stats if you're interested:
 <!-- <div>
